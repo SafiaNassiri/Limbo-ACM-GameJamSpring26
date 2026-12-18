@@ -2,6 +2,8 @@
 
 Limbo is a ragebait puzzle game where you play as a QA tester who gets sucked into the game they're supposed to be testing — and the only way out is to entertain Zyra, an all-powerful AI overlord with too much free time and zero empathy. Solve their puzzles. Survive their nonsense. Try not to throw your keyboard.
 
+Want to try the game yourself? [Limbo](https://bluekillspop.itch.io/limbo)
+
 ---
 
 # Project Overview
